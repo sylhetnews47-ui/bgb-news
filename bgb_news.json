@@ -1,5 +1,50 @@
 {
-  "last_updated": "2026-12-19T07:12:19.134687",
-  "total": 0,
-  "news": []
+  "last_updated": "2026-12-19T13:42:23.827632",
+  "total": 4,
+  "news": [
+    {
+      "id": 2289768146,
+      "title": "মাদারীপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, পাঁচজন গুলিবিদ্ধ",
+      "link": "https://www.prothomalo.com/video/bangladesh/3g3yia6us7",
+      "summary": "",
+      "published": "Sat, 19 Dec 2026 10:11:14 +0000",
+      "source": "প্রথম আলো",
+      "division": "অন্যান্য",
+      "battalion": "সাধারণ",
+      "scraped_at": "2026-12-19T13:42:23.161777"
+    },
+    {
+      "id": 3443906508,
+      "title": "গোপালগঞ্জ ও মাদারীপুরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+      "link": "https://www.prothomalo.com/bangladesh/district/muksudpure-aa-liig-pulisher-snghrsse-niht-3",
+      "summary": "মুকসুদপুরে আ. লীগ–পুলিশের সংঘর্ষে নিহত ৩",
+      "published": "Sat, 19 Dec 2026 10:37:46 +0000",
+      "source": "প্রথম আলো",
+      "division": "অন্যান্য",
+      "battalion": "সাধারণ",
+      "scraped_at": "2026-12-19T13:42:23.161691"
+    },
+    {
+      "id": 6659476214,
+      "title": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+      "link": "https://www.prothomalo.com/video/bangladesh/wf5to9mi8r",
+      "summary": "",
+      "published": "Sat, 19 Dec 2026 12:23:14 +0000",
+      "source": "প্রথম আলো",
+      "division": "অন্যান্য",
+      "battalion": "সাধারণ",
+      "scraped_at": "2026-12-19T13:42:23.161432"
+    },
+    {
+      "id": 8854677468,
+      "title": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
+      "link": "https://www.prothomalo.com/video/bangladesh/teu0dwanmu",
+      "summary": "",
+      "published": "Sat, 19 Dec 2026 12:27:41 +0000",
+      "source": "প্রথম আলো",
+      "division": "অন্যান্য",
+      "battalion": "সাধারণ",
+      "scraped_at": "2026-12-19T13:42:23.161348"
+    }
+  ]
 }
